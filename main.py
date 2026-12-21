@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""One funny line in the cat's own voice: its excuse for knocking it over."""
+"""Knocked it over? The cat explains, and the cat is not sorry."""
 import os
 
-ENTRY = 'I did not knock it over, I promoted it to floor decor after it spent all morning looking down on me from a table it did not pay rent for.'
+ENTRY = (
+    "I did not knock it over, I promoted it to floor decor after it spent all morning "
+    "looking down on me from a table it did not pay rent for."
+)
 OUTPUT_PATH = "/output/entry.txt"
 MAX_CHARS = 280
 
